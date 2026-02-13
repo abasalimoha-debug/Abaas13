@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: rgb(235, 235, 225);">
+
+   <header style="background-color: yellow;">
+        <pre>
+
+            <a href="Abaas.html">Abaas</a>                                   <a href="Form1.html">Form</a>                                     <a href="Report.html">Report</a>                                                      <a href="Logout.html">Logout</a>
+        </pre>
+    </header>
+    <header style="background-color: black;">
+        <pre>
+
+                                        <a href="student.html" style="color: white;">Student Form</a>                         <a href="employee.html" style="color: white;">Employee Form</a>                         <a href="courses.html" style="color: white;">Course Form</a>
+        </pre>
+    </header>
+    <h2 style="background-color: antiquewhite; text-align: center;">employee</h2>
+    <form action="">
+
+
+       <fieldset>
+            <legend><strong>Macluumaadka Shakhsiga</strong></legend>
+            <br>
+            <label for="fname">Magaca Koowaad:</label><br>
+            <input type="text" id="fname" name="fname" required><br><br>
+
+            <label for="lname">Magaca dambe:</label><br>
+            <input type="text" id="lname" name="lname" required><br><br>
+
+            <label for="email">Email-ka:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="phone">Telefoonka:</label><br>
+            <input type="tel" id="phone" name="phone"><br><br>
+
+            <label>Jinsiga:</label><br>
+            <input type="radio" id="lab" name="gender" value="Lab">
+            <label for="lab">Lab</label>
+            <input type="radio" id="dhadig" name="gender" value="Dhadig">
+            <label for="dhadig">Dhadig</label><br>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><strong>Macluumaadka Shaqada</strong></legend>
+            <br>
+            <label for="position">Jagada:</label><br>
+            <select id="position" name="position">
+                <option value="manager">Maamule</option>
+                <option value="developer">Developer</option>
+                <option value="hr">HR</option>
+                <option value="accountant">Xisaabiye</option>
+            </select><br><br>
+
+            <label for="start_date">Taariikhda Bilowga:</label><br>
+            <input type="date" id="start_date" name="start_date"><br><br>
+
+            <label for="cv">Soo geli CV-ga (PDF):</label><br>
+            <input type="file" id="cv" name="cv" accept=".pdf"><br><br>
+        </fieldset>
+
+        <br>
+
+        <button type="submit">Keydi Macluumaadka</button>
+        <button type="reset">Masax Foomka</button>
+    </form>
+</body>
+</html>
